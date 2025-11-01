@@ -1,0 +1,29 @@
+{
+  "name": "docs-vitepress-test",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000d\u0000o\u0000c\u0000s\u0000-\u0000v\u0000i\u0000t\u0000e\u0000p\u0000r\u0000e\u0000s\u0000s\u0000-\u0000t\u0000e\u0000s\u0000t\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gochicus/docs-vitepress-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gochicus/docs-vitepress-test/issues"
+  },
+  "homepage": "https://github.com/gochicus/docs-vitepress-test#readme",
+  "devDependencies": {
+    "@vue/compiler-sfc": "^3.5.22",
+    "vitepress": "^2.0.0-alpha.12",
+    "vue": "^3.5.22"
+  }
+}
